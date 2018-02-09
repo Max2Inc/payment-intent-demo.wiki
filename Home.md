@@ -1,4 +1,4 @@
-#VeeaPay Integration for Android
+# VeeaPay Integration for Android
 
 * Intents
 * Integrating Login and Payment Screens
