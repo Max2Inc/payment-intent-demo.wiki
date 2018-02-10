@@ -4,7 +4,7 @@ Below we provide samples on how to invoke different actions on VeeaPay.
 
 ## Payment Action
 
-Use this action when you want to check out and create a payment ticket in the key `"vc.key.ticket"`. This intent call uses the `private static final String VAL_TICKET`constant which is a String GSON representation of the `com.max2.veeaconnect.sdk.domain.entities.payments.Ticket` class.
+Use this action when you want to check out and create a payment ticket in the key `"vc.key.ticket"`. This intent call uses the `VAL_TICKET`constant which is a String GSON representation of the`com.max2.veeaconnect.sdk.domain.entities.payments.Ticket` class.
 
 
 ```java
